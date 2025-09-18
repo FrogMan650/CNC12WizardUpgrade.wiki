@@ -1,0 +1,5 @@
+**Update wishlist**
+* Simplified renaming of old directory
+* Better error/warning handling for M6
+* Better error/warning handling for differing machine types
+* Transfer mfunc files if they're attached to aux keys
