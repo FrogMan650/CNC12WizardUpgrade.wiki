@@ -3,6 +3,6 @@
 * Better error/warning handling for M6
 * Better error/warning handling for differing machine types
 * Transfer mfunc files if they're attached to aux keys
-* Allow transfer between machine types (Mill to Router or Plasma to Laser etc.)
+* Allow transfer between certain machine types (Mill to Router or Plasma to Laser etc.)
 * Transfer msg_log.txt
 * Copy over WMPG macros
