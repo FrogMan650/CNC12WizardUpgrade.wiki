@@ -8,3 +8,4 @@
 * Copy over WMPG macros
 * Handle custom PLC warnings
 * Handle custom VCP skins
+* Edit the PLC with the I/O directly
