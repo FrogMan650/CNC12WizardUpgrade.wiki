@@ -6,3 +6,4 @@
 * Allow transfer between certain machine types (Mill to Router or Plasma to Laser etc.)
 * Transfer msg_log.txt
 * Copy over WMPG macros
+* Handle custom PLC/custom VCP skin
