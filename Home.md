@@ -9,3 +9,4 @@
 * Handle custom PLC warnings
 * Handle custom VCP skins
 * Edit the PLC with the I/O directly
+* Copy over vcp skin if custom VCP selected
