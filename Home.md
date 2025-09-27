@@ -10,3 +10,4 @@
 * Handle custom VCP skins
 * Edit the PLC with the I/O directly
 * Copy over vcp skin if custom VCP selected
+* Copy over and edit _set-absolute-encoder-position-home-offset for Hickory
