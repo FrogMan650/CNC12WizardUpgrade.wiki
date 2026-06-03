@@ -13,3 +13,4 @@
 * ~~Copy over and edit _set-absolute-encoder-position-home-offset for Hickory~~
 * ~~Make the window resizable and scalable~~
 * Allow updating from a report
+* Transfer color profiles
